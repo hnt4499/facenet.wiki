@@ -3,6 +3,7 @@ This page describes how to train your own classifier on your own dataset. Here i
 > Summary:
 * Use train_classifier.py
 * Default classifier: SVC (linear)
+* Use pre-trained model
 
 # Train a classifier on LFW
 For this experiment we train a classifier using a subset of the LFW images. The LFW dataset is split into a training and a test set. Then a pretrained model is loaded, and this model is then used to generate features for the selected images. The pretrained model is typically trained on a much larger dataset in order to give decent performance (in this case a subset of the MS-Celeb-1M dataset).
